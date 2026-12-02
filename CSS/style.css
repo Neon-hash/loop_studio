@@ -1,0 +1,258 @@
+:root{
+    --immcolor: #FFFEFD;
+    --dark: #070707;
+    --pcolor: #9C9C9C;
+
+    --h1font: Georgia, 'Times New Roman', Times, serif;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+}
+
+.head{
+    background-image: url(/assest/images/desktop/image-hero.jpg);
+    background-size: cover;
+    height: 100vh;
+
+    padding: 50px  100px;
+}
+
+.hamburger{
+    display: none;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.nav-links{
+    display: flex;
+    gap: 30px;
+
+    a{
+        text-decoration: none;
+        color: var(--immcolor);
+        cursor: pointer;
+    }
+}
+
+a:hover{
+    border-bottom: 2px solid var(--immcolor);
+}
+
+.box{
+    border: 2px solid var(--immcolor);
+    width: 30%;
+    height: 30vh;
+
+    padding: 18px;
+    position: relative;
+    top: 50px;
+}
+
+.box h1{
+    color: var(--immcolor);
+    font-family: var(--h1font);
+    font-weight: 100;
+    letter-spacing: 2px;
+}
+
+.lead{
+    display: flex;
+    padding: 60px 30px;
+}
+
+.vr_guy img{
+    object-fit: contain;
+}
+
+.VR_lead{
+    background-color: var(--immcolor);
+    position: relative;
+    top: 200px;
+    right: 160px;
+
+    padding: 80px;
+
+    height: 300px;
+}
+
+.VR_lead h1{
+    font-family: var(--h1font);
+    font-weight: 100;
+}
+
+.VR_lead p{
+    color: var(--pcolor);
+    font-size: 12px;
+    line-height: 18px;
+
+    position: relative;
+    top: 50px;
+}
+
+.creations{
+    padding: 0 50px;
+}
+
+.create{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 50px;
+}
+.create h1{
+    font-family: var(--h1font);
+    font-weight: 100;
+}
+.create button{
+    padding: 8px;
+    background-color: var(--dark);
+    color: var(--immcolor);
+
+    border: none;
+    cursor: pointer;
+
+    width: 100px;
+}
+
+.prjs{
+    display: flex;
+    justify-content: space-between;
+}
+
+.prjs h1{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 22px;
+    font-weight: 100;
+    color: var(--immcolor);
+
+    position: relative;
+    bottom: 90px;
+    left: 80px;
+}
+
+
+/* Media Queries */
+@media (max-width: 578px){
+    .hamburger{
+        z-index: 200;
+        display: block;
+        height: 0;
+        position: relative;
+        left: 30px;
+        top: 20px;
+    }
+
+    .logo img{
+        z-index: 1000;
+        position: relative;
+        right: 80px;
+        top: 20px;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        background-color: var(--dark);
+
+        height: 90svh;
+        width: 100vw;
+        position: relative;
+        top: -40px;
+        left: 120px;
+        transition: 0.3s ease-in;
+
+        padding: 40px;
+
+        z-index: 10;
+        a{
+            position: relative;
+            top: 80px;
+            
+            width: 400px;
+            text-align: start;
+        }
+    }
+
+    a:hover{
+        border: none;
+    }
+
+    .nav-links.active{
+        position: relative;
+        left: -330px;
+    }
+
+    .box{
+        position: relative;
+        top: -500px;
+        right: 60px;
+        width: 300px;
+    }
+
+    .lead{
+        flex-direction: column;
+        height: 50svh;
+    }
+    .vr_guy img{
+        width: 90vw;
+        position: relative;
+        right: 14px;
+    }
+
+    .VR_lead{
+        width: 100vw;
+        height: 30svh;
+        position: relative;
+        left: -40px;
+        top: 30px;
+
+        h1{
+            font-size: 20px;
+            position: relative;
+
+        }
+
+        p{
+            width: 100vw;
+        }
+    }
+
+    .create{
+        position: relative;
+        top: 300px;
+
+        button{
+            background-color: var(--immcolor);
+            color: var(--dark);
+            border: 1px solid var(--dark);
+            position: relative;
+            top: 4730px;
+            right: 80px;
+            z-index: 100;
+
+            width: 140px;
+        }
+    }
+
+    .prjs{
+        flex-direction: column;
+        position: relative;
+        top: 300px;
+    }
+
+    .project img{
+        width: 300px;
+        /* height: 30svh; */
+    }
+}
