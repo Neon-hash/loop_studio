@@ -15,6 +15,7 @@
 body{
     width: 100%;
     height: 100vh;
+    overflow-x: hidden;
 }
 
 .head{
@@ -72,24 +73,33 @@ a:hover{
     padding: 60px 30px;
 }
 
-.vr_guy img{
-    object-fit: contain;
+.vr_guy{
+    background-image: url(/assest/images/desktop/image-interactive.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    height: 80vh;
 }
 
 .VR_lead{
     background-color: var(--immcolor);
     position: relative;
-    top: 200px;
-    right: 160px;
+    top: 190px;
+    right: 100px;
 
     padding: 80px;
 
+    width: 100%;
     height: 300px;
 }
 
 .VR_lead h1{
     font-family: var(--h1font);
     font-weight: 100;
+    text-align: start;
+
+    margin-top: -30px;
 }
 
 .VR_lead p{
@@ -97,8 +107,7 @@ a:hover{
     font-size: 12px;
     line-height: 18px;
 
-    position: relative;
-    top: 50px;
+    padding-top: 10px;
 }
 
 .creations{
@@ -129,6 +138,8 @@ a:hover{
 .prjs{
     display: flex;
     justify-content: space-between;
+
+    margin-bottom: 20px;
 }
 
 .prjs h1{
@@ -138,13 +149,104 @@ a:hover{
     color: var(--immcolor);
 
     position: relative;
-    bottom: 90px;
+    top: 320px;
     left: 80px;
 }
 
+.project{
+    width: 22%;
+    height: 70vh;
+}
+
+.one{
+    background-image: url(/assest/images/desktop/image-deep-earth.jpg);
+    background-size: cover;
+}
+
+.two{
+    background-image: url(/assest/images/desktop/image-night-arcade.jpg);
+    background-size: cover;
+}
+
+.three{
+    background-image: url(/assest/images/desktop/image-soccer-team.jpg);
+    background-size: cover;
+}
+
+.four{
+    background-image: url(/assest/images/desktop/image-grid.jpg);
+    background-size: cover;
+}
+
+.five{
+    background-image: url(/assest/images/desktop/image-from-above.jpg);
+    background-size: cover;
+}
+
+.six{
+    background-image: url(/assest/images/desktop/image-pocket-borealis.jpg);
+    background-size: cover;
+}
+
+.seven{
+    background-image: url(/assest/images/desktop/image-curiosity.jpg);
+    background-size: cover;
+}
+
+.eight{
+    background-image: url(/assest/images/desktop/image-fisheye.jpg);
+    background-size: cover;
+}
+
+/* Footer */
+footer{
+    background-color: var(--dark);
+    margin-top: 90px;
+    padding: 0 80px;
+
+    height: 30vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-logo img{
+    margin-top: -28px;
+    margin-bottom: 10px;
+}
+
+.footer-links a{
+    display: flex;
+    text-decoration: none;
+    color: var(--immcolor);
+    cursor: pointer;
+}
+
+.social_acct{
+    display: flex;
+    gap: 18px;
+
+    margin-top: -28px;
+}
+
+.social_acct img:hover{
+    border-bottom: 2px solid var(--immcolor);
+    padding-bottom: 4px;
+}
+
+.socials span{
+    color: var(--immcolor);
+    position: relative;
+    top: 18px;
+}
+
+
 
 /* Media Queries */
-@media (max-width: 578px){
+@media (max-width: 578px) {
+    .head{
+        background-image: url(/assest/images/mobile/image-hero.jpg);
+    }
     .hamburger{
         z-index: 200;
         display: block;
@@ -165,11 +267,11 @@ a:hover{
         flex-direction: column;
         background-color: var(--dark);
 
-        height: 90svh;
+        height: 100svh;
         width: 100vw;
         position: relative;
         top: -40px;
-        left: 120px;
+        left: 110px;
         transition: 0.3s ease-in;
 
         padding: 40px;
@@ -190,7 +292,7 @@ a:hover{
 
     .nav-links.active{
         position: relative;
-        left: -330px;
+        left: -315px;
     }
 
     .box{
@@ -204,10 +306,11 @@ a:hover{
         flex-direction: column;
         height: 50svh;
     }
-    .vr_guy img{
-        width: 90vw;
-        position: relative;
-        right: 14px;
+    .vr_guy{
+       background-image: url(/assest/images/mobile/image-interactive.jpg);
+       background-size: contain;
+       width: 85vw;
+       min-height: 50svh;
     }
 
     .VR_lead{
@@ -215,7 +318,7 @@ a:hover{
         height: 30svh;
         position: relative;
         left: -40px;
-        top: 30px;
+        top: -190px;
 
         h1{
             font-size: 20px;
@@ -228,6 +331,11 @@ a:hover{
         }
     }
 
+    .creations{
+        position: relative;
+        top: -200px;
+    }
+
     .create{
         position: relative;
         top: 300px;
@@ -237,11 +345,13 @@ a:hover{
             color: var(--dark);
             border: 1px solid var(--dark);
             position: relative;
-            top: 4730px;
+            top: 1640px;
             right: 80px;
             z-index: 100;
 
             width: 140px;
+
+            /* margin-bottom: 60px; */
         }
     }
 
@@ -249,10 +359,97 @@ a:hover{
         flex-direction: column;
         position: relative;
         top: 300px;
+
+        h1{
+            z-index: 100;
+            position: relative;
+            top: 80px;
+            left: 30px;
+        }
     }
 
-    .project img{
-        width: 300px;
-        /* height: 30svh; */
+    .project{
+        width: 100vw;
+        height: 20svh;
+
+        position: relative;
+        right: 28px;
+
+        margin-bottom: 20px;
+    }
+
+    .one{
+        background-image: url(/assest/images/mobile/image-deep-earth.jpg);
+        background-size: cover;
+    }
+
+    .two{
+        background-image: url(/assest/images/mobile/image-night-arcade.jpg);
+        background-size: cover;
+    }
+
+    .three{
+        background-image: url(/assest/images/mobile/image-soccer-team.jpg);
+        background-size: cover;
+    }
+
+    .four{
+        background-image: url(/assest/images/mobile/image-grid.jpg);
+        background-size: cover;
+    }
+
+    .five{
+        background-image: url(/assest/images/mobile/image-from-above.jpg);
+        background-size: cover;
+    }
+
+    .six{
+        background-image: url(/assest/images/mobile/image-pocket-borealis.jpg);
+        background-size: cover;
+    }
+
+    .seven{
+        background-image: url(/assest/images/mobile/image-curiosity.jpg);
+        background-size: cover;
+    }
+
+    .eight{
+        background-image: url(/assest/images/mobile/image-fisheye.jpg);
+        background-size: cover;
+    }
+
+    footer{
+        width: 100vw;
+        height: 50svh;
+        flex-direction: column;
+
+        .logo_nav{
+            position: relative;
+            top: 80px;
+        }
+
+        margin-top: 220px;
+    }
+
+    .footer-links{
+        flex-direction: column;
+        position: relative;
+        left: 60px;
+        a{
+            margin-bottom: 18px;
+        }
+    }
+
+    .socials{
+        position: relative;
+        bottom: 34px;
+        width: 100vw;
+
+        text-align: center;
+
+        #acct{
+            position: relative;
+            left: 120px;
+        }
     }
 }
